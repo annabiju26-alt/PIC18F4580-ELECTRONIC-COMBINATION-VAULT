@@ -31,6 +31,8 @@ The **Electronic Combination Vault** is a digital security lock simulation built
 
 ## ⚡ Circuit Diagram
 
+![image alt](https://github.com/annabiju26-alt/PIC18F4580-ELECTRONIC-COMBINATION-VAULT/blob/89ba0466a68846b3902d4600feb8f0f9d0ac73c0/schematic.png.png)
+
 
 > 💡 **Note:** Save your Proteus screenshot as `schematic.png` and upload it directly into the root directory of this repository for the image to display here automatically.
 
